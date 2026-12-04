@@ -1,58 +1,57 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,100:12766E&height=220&section=header&text=Vishesh%20Panchal&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20%26%20Mobile%20App%20Developer&descAlignY=60&descSize=17" width="100%" alt="Vishesh Panchal — Full-Stack and Mobile App Developer" />
 
-  **Design · Develop · Deploy**
+<img src="./profile-banner.svg" width="100%" alt="Vishesh Panchal — Full-Stack and Mobile App Developer" />
 
-  [![GitHub](https://img.shields.io/badge/GitHub-panchal--vishesh-161B22?style=for-the-badge&logo=github)](https://github.com/panchal-vishesh)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-12766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.vishesh.work.gd)
+**Design · Develop · Deploy**
+
+[Portfolio](https://portfolio.vishesh.work.gd) · [LinkedIn](https://www.linkedin.com/in/vishesh-panchal-144281353/) · [Other GitHub account](https://github.com/visheshpanchal27)
+
 </div>
 
 ## About me
 
-I build web applications, mobile experiences and digital products with an emphasis on performance, reliability and intuitive interfaces.
+I build web applications, mobile apps and Android TV experiences with a focus on reliable APIs, secure data access and performance.
 
-- Building full-stack applications with React, Node.js and modern databases.
-- Exploring mobile development with React Native, Expo and Capacitor.
-- Interested in secure APIs, database design, deployment and performance optimization.
-- Based in India.
+## One developer · Two GitHub accounts
 
-## Technology stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,redux&theme=dark" alt="Frontend technologies" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase,firebase&theme=dark" alt="Backend and database technologies" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,vercel&theme=dark" alt="Development and deployment tools" />
-</div>
+| Account | Focus |
+| --- | --- |
+| [panchal-vishesh](https://github.com/panchal-vishesh) | AyoZ and VishFlix |
+| [visheshpanchal27](https://github.com/visheshpanchal27) | Web development and machine learning projects |
 
 ## Featured projects
 
-| Project | Overview | Technologies |
-| :--- | :--- | :--- |
-| **AyoZ** | Restaurant dine-in pre-order and table booking platform. | React Native, Expo, Node.js, Supabase |
-| **VishFlix** | Android TV entertainment application focused on responsive navigation and performance. | React, TypeScript, Capacitor |
-| **MERN E-commerce** | Full-stack shopping application with cart, order tracking and product management. | React, Redux Toolkit, Express, MongoDB |
+| Project | Overview | Explore |
+| --- | --- | --- |
+| AyoZ | Restaurant dine-in pre-order and table booking | [Website](https://ayoz.in) |
+| VishFlix | Android TV application | [Development account](https://github.com/panchal-vishesh) |
+| MERN E-commerce | Shopping, cart and order tracking | [Repository](https://github.com/visheshpanchal27/Mern) |
+| DeepFakeDetector | Computer vision and AI-generated content detection | [Repository](https://github.com/visheshpanchal27/DeepFakeDetector) |
+| DeepFakeDetector website | Web interface | [Repositories](https://github.com/visheshpanchal27?tab=repositories) |
+| Portfolio | Personal developer website | [Repository](https://github.com/visheshpanchal27/portfolio) |
+| Demo Portfolio | Modern Next.js portfolio | [Repository](https://github.com/visheshpanchal27/demo-portfolio) |
 
-## Development focus
+## Technology stack
 
-- Mobile-first experiences and responsive interfaces
-- Secure backend services and reliable database workflows
-- Application performance and deployment automation
-- Maintainable code and practical testing
+| Area | Technologies |
+| --- | --- |
+| Frontend | React · Next.js · TypeScript · JavaScript · Tailwind CSS · Redux |
+| Mobile | React Native · Expo · Capacitor · Android |
+| Backend | Node.js · Express · Python · Flask |
+| Data | Supabase · PostgreSQL · MongoDB · Firebase |
+| Infrastructure | Git · GitHub · Docker · AWS · Vercel |
 
 ## GitHub activity
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=panchal-vishesh&show_icons=true&hide_border=true&bg_color=0d1117&title_color=5eead4&text_color=c9d1d9&icon_color=5eead4" alt="GitHub statistics" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=panchal-vishesh&layout=compact&hide_border=true&bg_color=0d1117&title_color=5eead4&text_color=c9d1d9" alt="Most used public repository languages" />
-</div>
+| Account | Live GitHub information |
+| --- | --- |
+| panchal-vishesh | [Contributions](https://github.com/panchal-vishesh#year-list-container) · [Repositories](https://github.com/panchal-vishesh?tab=repositories) |
+| visheshpanchal27 | [Contributions](https://github.com/visheshpanchal27#year-list-container) · [Repositories](https://github.com/visheshpanchal27?tab=repositories) |
 
 ---
 
 <div align="center">
-  <b>Build with purpose. Improve continuously.</b>
-  <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,100:12766E&height=100&section=footer" width="100%" alt="" />
+
+**Build with purpose. Improve continuously.**
+
 </div>
